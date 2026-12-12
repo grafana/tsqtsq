@@ -22,7 +22,7 @@
     "type": "git",
     "url": "git+https://github.com/grafana/tsqtsq.git"
   },
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.27.0",
   "engines": {
     "node": ">=24"
   },
